@@ -271,15 +271,14 @@ footer h3{color:#ffc21a}
 .whatsapp{border:3px solid #15120d;box-shadow:4px 4px 0 #15120d}
 @media(max-width:800px){.hero-image:before{display:none}}
 
-.thanks{position:fixed;inset:0;background:#15120dcc;display:none;align-items:center;justify-content:center;z-index:500;padding:20px}
-.thanks.show{display:flex}
-.thanks-box{background:#fff;border:3px solid #15120d;border-radius:18px;box-shadow:8px 8px 0 #ffc21a;max-width:420px;width:100%;padding:36px 28px;text-align:center;animation:pop .35s ease}
-@keyframes pop{from{transform:scale(.85);opacity:0}}
-.thanks-tick{width:70px;height:70px;border-radius:50%;background:#ffc21a;border:3px solid #15120d;display:grid;place-items:center;font-size:34px;margin:0 auto 18px}
-.thanks-box h2{font:800 28px Outfit;color:#15120d;margin-bottom:10px}
-.thanks-box p{color:#6f675a;font-size:14px;line-height:1.7;margin-bottom:22px}
-.thanks-box .btn{width:100%}
-.thanks-box .wa-link{display:none;margin-bottom:12px;background:#20c66a;color:#fff}
+
+.v-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.v-chip{display:flex;align-items:center;gap:16px;background:#fff;border:2px solid #15120d;border-radius:14px;box-shadow:5px 5px 0 #15120d;padding:22px 24px;transition:.3s}
+.v-chip:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 #15120d}
+.v-chip span{width:56px;height:56px;border-radius:14px;background:#ffc21a;display:grid;place-items:center;font-size:30px;flex:none}
+.v-chip strong{font:700 18px Outfit;color:#15120d}
+@media(max-width:800px){.v-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.v-grid{grid-template-columns:1fr}}
 </style>
 
 <script type="application/ld+json">
@@ -308,7 +307,7 @@ footer h3{color:#ffc21a}
   <nav class="navlinks" id="navlinks">
    <a href="#home">Home</a>
    <a href="#services">Services</a>
-   <a href="#fleet">Our Fleet</a>
+   <a href="#vehicles">Vehicles</a>
    <a href="#packages">Packages</a>
    <a href="#contact">Contact</a>
    <a href="#booking" class="btn">Book Now ↗</a>
@@ -356,7 +355,7 @@ footer h3{color:#ffc21a}
     <div class="field"><label>Travel Date *</label><input id="date" required type="date"></div>
     <div class="field"><label>Pickup Time</label><input id="time" type="time"></div>
     <div class="field"><label>Passengers</label><select id="passengers"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8+</option></select></div>
-    <div class="field"><label>Preferred Vehicle</label><select id="vehicle"><option>Any Available Vehicle</option><option>Toyota Taisor</option><option>Innova Crysta</option><option>Tempo Traveller</option></select></div>
+    <div class="field"><label>Preferred Vehicle</label><select id="vehicle"><option>Any Available Vehicle</option><option>Hatchback / Sedan</option><option>SUV / MUV</option><option>Innova Crysta</option><option>Tempo Traveller</option><option>Mini Bus / Bus</option></select></div>
    </div>
    <button class="btn booking-submit" type="submit">Send Booking Request on WhatsApp ↗</button>
   </form>
@@ -381,22 +380,12 @@ footer h3{color:#ffc21a}
  </div>
 </section>
 
-<section id="fleet">
+<section id="vehicles">
  <div class="container">
-  <div class="section-head"><small>COMFORT ON WHEELS</small><h2>Choose Your Ride</h2><p>Vehicles for different travel needs.</p></div>
-  <div class="fleet-grid">
-   <article class="car-card">
-    <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80" alt="Comfortable car">
-    <div class="car-info"><h3>Comfort Cars</h3><p>Toyota Taisor and other comfortable cars for everyday travel.</p><button class="btn" onclick="chooseVehicle('Toyota Taisor')">Book This Vehicle</button></div>
-   </article>
-   <article class="car-card">
-    <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=800&q=80" alt="Premium car">
-    <div class="car-info"><h3>Innova Crysta</h3><p>Extra comfort and space for family and outstation journeys.</p><button class="btn" onclick="chooseVehicle('Innova Crysta')">Book This Vehicle</button></div>
-   </article>
-   <article class="car-card">
-    <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=800&q=80" alt="Group travel vehicle">
-    <div class="car-info"><h3>Tempo Traveller</h3><p>Spacious group travel for tours and outings.</p><button class="btn" onclick="chooseVehicle('Tempo Traveller')">Book This Vehicle</button></div>
-   </article>
+  <div class="section-head"><small>OUR FLEET</small><h2>All Types of Vehicles Available</h2><p>From small cars to big groups, we have the right vehicle for every trip.</p></div>
+  <div style="text-align:center;margin-top:10px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+   <a href="#booking" class="btn">Book Your Vehicle ↗</a>
+   <a href="tel:+916362635718" class="btn btn-orange">☎ Call Now</a>
   </div>
  </div>
 </section>
@@ -464,7 +453,7 @@ footer h3{color:#ffc21a}
  <div class="container">
   <div class="footer-grid">
    <div><h3>🚕 SHREE DEVI TRAVELS MANIPAL</h3><p>Safe Journeys. Reliable Service. Unforgettable Experiences.</p><p>Your Journey, Our Responsibility. ❤️</p></div>
-   <div><h3>Quick Links</h3><a href="#home">Home</a><a href="#services">Services</a><a href="#fleet">Our Fleet</a><a href="#packages">Packages</a><a href="#booking">Book Now</a></div>
+   <div><h3>Quick Links</h3><a href="#home">Home</a><a href="#services">Services</a><a href="#vehicles">Vehicles</a><a href="#packages">Packages</a><a href="#booking">Book Now</a></div>
    <div><h3>Our Services</h3><a href="#services">Airport Transfers</a><a href="#services">Outstation Trips</a><a href="#services">Family Tours</a><a href="#services">Temple Tours</a></div>
   </div>
   <div class="footer-bottom">© <span id="year"></span> SHREE DEVI TRAVELS MANIPAL. All Rights Reserved.</div>
@@ -474,16 +463,6 @@ footer h3{color:#ffc21a}
 <div class="callbar">
  <a class="btn" href="tel:+916362635718">☎ Call Now</a>
  <a class="btn btn-orange" href="#booking">Book Now ↗</a>
-</div>
-
-<div class="thanks" id="thanks" role="dialog" aria-modal="true" aria-labelledby="thanksTitle">
- <div class="thanks-box">
-  <div class="thanks-tick">✓</div>
-  <h2 id="thanksTitle">Thank You!</h2>
-  <p>Nimma booking request kaluhisalaagide. Namma team WhatsApp alli nimmannu bega sampark maadutte. Dhanyavaadagalu, <b id="thanksName"></b>!<br>Your request has been sent. We will contact you shortly.</p>
-  <a class="btn wa-link" id="waLink" href="#" target="_blank" rel="noopener">Open WhatsApp to send ↗</a>
-  <button class="btn" type="button" onclick="closeThanks()">OK</button>
- </div>
 </div>
 
 <a class="whatsapp" href="https://wa.me/916362635718" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
@@ -512,9 +491,6 @@ function choosePackage(dest){
  document.getElementById("booking").scrollIntoView({behavior:"smooth"});
 }
 
-function closeThanks(){document.getElementById("thanks").classList.remove("show")}
-document.getElementById("thanks").addEventListener("click",function(e){if(e.target===this)closeThanks()});
-document.addEventListener("keydown",function(e){if(e.key==="Escape")closeThanks()});
 
 function toggleMenu(){
  document.getElementById("navlinks").classList.toggle("open");
@@ -523,10 +499,6 @@ document.querySelectorAll(".navlinks a").forEach(a=>{
  a.addEventListener("click",()=>document.getElementById("navlinks").classList.remove("open"));
 });
 
-function chooseVehicle(vehicle){
- document.getElementById("vehicle").value=vehicle;
- document.getElementById("booking").scrollIntoView({behavior:"smooth"});
-}
 
 document.getElementById("date").min=new Date().toISOString().split("T")[0];
 document.getElementById("year").textContent=new Date().getFullYear();
@@ -557,13 +529,10 @@ document.getElementById("bookingForm").addEventListener("submit",function(e){
   "Thank you!"
  ].join("\n");
  const waUrl="https://wa.me/"+BOOKING_NUMBER+"?text="+encodeURIComponent(details);
- document.getElementById("thanksName").textContent=name;
- const wl=document.getElementById("waLink");wl.href=waUrl;wl.style.display="none";
- document.getElementById("thanks").classList.add("show");
  document.getElementById("bookingForm").reset();
  let w=null;
  try{w=window.open(waUrl,"_blank")}catch(err){}
- if(!w){wl.style.display="flex"}
+ if(!w){window.location.href=waUrl}
 });
 </script>
 </body>
