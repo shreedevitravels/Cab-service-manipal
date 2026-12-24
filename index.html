@@ -2,537 +2,238 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#15120d">
-<meta name="description" content="Shree Devi Travels Manipal - taxi, cab, Innova Crysta and Tempo Traveller on rent in Manipal, Udupi. Mangalore airport transfers, outstation and temple tours.">
-<title>Shree Devi Travels Manipal | Cab, Taxi & Tempo Traveller in Manipal, Udupi</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#07080f">
+<title>Shree Devi Cab Service | Cab, Taxi &amp; Tour Packages in Manipal</title>
+<meta name="description" content="Shree Devi Cab Service: safe, reliable cab and tour services in Manipal, Udupi and Mangalore. Airport transfers, outstation trips, family and temple tours.">
+<meta name="claude:search" content="Dark colourful travel website for a taxi and tour operator in Manipal, Udupi, Karnataka with vehicles, services and a booking form.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9A%95%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TaxiService","name":"Shree Devi Cab Service","telephone":"+916362635718","email":"shreedevitravelsofficial@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Eshwar Nagar","addressLocality":"Manipal","addressRegion":"Karnataka","addressCountry":"IN"},"areaServed":["Manipal","Udupi","Mangalore"]}</script>
 <style>
-:root{
- --navy:#15120d;
- --blue:#b8780a;
- --orange:#ffc21a;
- --light:#fffaf0;
- --text:#1f1a12;
- --muted:#6f675a;
- --white:#fff;
- --shadow:0 15px 45px rgba(16,54,100,.10);
-}
-*{margin:0;padding:0;box-sizing:border-box}
+@property --a{syntax:"<angle>";initial-value:0deg;inherits:false}
+:root{--gold:#e8b04a;--ink:#07080f;--card:rgba(18,20,32,.82);--line:rgba(255,255,255,.1);--txt:#e9ecf5;--mute:#9aa3b8}
+*{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:'DM Sans',sans-serif;color:var(--text);background:#fff}
-button,input,select,textarea{font:inherit}
-a{text-decoration:none;color:inherit}
-.container{width:min(1150px,92%);margin:auto}
-.topbar{background:var(--navy);color:#fff;padding:10px 0;font-size:12px}
-.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-header{background:#fff;position:sticky;top:0;z-index:100;box-shadow:0 4px 20px #15120d10}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between}
-.logo{display:flex;align-items:center;gap:10px}
-.logo-icon{width:43px;height:43px;border-radius:14px;background:linear-gradient(135deg,var(--blue),#ffd766);color:white;display:grid;place-items:center;font-size:24px}
-.logo strong{display:block;font-family:Outfit;font-size:17px;color:var(--navy)}
-.logo small{font-size:10px;color:var(--muted);letter-spacing:2px}
-.navlinks{display:flex;align-items:center;gap:25px;font-size:13px;font-weight:700}
-.navlinks a:hover{color:var(--blue)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:13px 21px;background:var(--blue);color:white;font-weight:800;cursor:pointer;transition:.25s}
-.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px #b8780a40}
-.btn-orange{background:var(--orange);color:#1f1a12}
-.menu-btn{display:none;background:none;border:0;font-size:27px;color:var(--navy)}
-.hero{background:linear-gradient(120deg,#fff6dc 0%,#fff 60%,#fff0c4 100%);padding:78px 0 85px;overflow:hidden;position:relative}
-.hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:35px}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#2a2318;color:var(--blue);border-radius:50px;padding:9px 14px;font-size:12px;font-weight:800}
-.hero h1{font:800 clamp(39px,5vw,66px)/1.08 Outfit;color:var(--navy);margin:22px 0}
-.hero h1 span{color:var(--blue)}
-.hero p{color:var(--muted);line-height:1.8;font-size:15px;max-width:500px}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.hero-image{position:relative}
-.hero-image img{width:100%;display:block;filter:drop-shadow(0 25px 22px #18395a20);animation:float 4s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-12px)}}
-.float-card{position:absolute;bottom:10px;left:0;background:white;padding:15px 20px;border-radius:15px;box-shadow:var(--shadow);font-size:12px;font-weight:800}
-.float-card span{display:block;color:#16a36a;font-size:11px;margin-top:4px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px;max-width:450px}
-.stat{border-left:3px solid var(--orange);padding-left:12px}
-.stat strong{display:block;font:800 22px Outfit;color:var(--navy)}
-.stat small{color:var(--muted);font-size:11px}
-section{padding:78px 0}
-.section-head{text-align:center;margin-bottom:38px}
-.section-head small{color:var(--blue);font-weight:800;letter-spacing:2px}
-.section-head h2{font:800 clamp(28px,4vw,40px) Outfit;color:var(--navy);margin:10px 0}
-.section-head p{color:var(--muted);font-size:14px}
-.booking-section{background:var(--navy);padding:45px 0}
-.booking-box{background:#fff;border-radius:22px;padding:30px;box-shadow:var(--shadow)}
-.booking-box h2{font:800 27px Outfit;color:var(--navy);margin-bottom:7px}
-.booking-box>p{color:var(--muted);font-size:13px;margin-bottom:24px}
-.booking-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.field label{display:block;font-size:12px;font-weight:800;margin-bottom:8px}
-.field input,.field select,.field textarea{width:100%;border:1px solid #e3d8c0;background:#fffaf0;border-radius:10px;padding:13px;outline:none;color:var(--text);min-width:0}
-.field input:focus,.field select:focus{border-color:var(--blue)}
-.booking-submit{margin-top:20px;width:100%}
-.services{background:var(--light)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.service-card{background:white;padding:27px;border-radius:18px;box-shadow:var(--shadow);transition:.3s}
-.service-card:hover{transform:translateY(-7px)}
-.service-icon{width:53px;height:53px;background:#fff3cf;border-radius:15px;display:grid;place-items:center;font-size:27px;margin-bottom:20px}
-.service-card h3{font:700 19px Outfit;margin-bottom:10px}
-.service-card p{font-size:13px;color:var(--muted);line-height:1.7}
-.fleet-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.car-card{border:1px solid #eadfc8;border-radius:18px;overflow:hidden;background:#fff;transition:.3s}
-.car-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
-.car-card img{width:100%;height:190px;object-fit:cover;background:var(--light)}
-.car-info{padding:20px}
-.car-info h3{font:700 20px Outfit;color:var(--navy)}
-.car-info p{font-size:13px;color:var(--muted);margin:9px 0 18px}
-.car-info button{width:100%}
-.offer{background:linear-gradient(110deg,#2a2318,#b8780a 65%,#368cff);color:white;border-radius:25px;padding:45px;display:flex;align-items:center;justify-content:space-between;gap:20px;overflow:hidden}
-.offer small{color:#ffd49f;font-weight:800;letter-spacing:2px}
-.offer h2{font:800 clamp(27px,4vw,43px) Outfit;margin:12px 0}
-.offer p{font-size:14px;color:#d9d0bb}
-.offer .btn{background:var(--orange);color:var(--navy);margin-top:20px}
-.offer-icon{font-size:100px;animation:float 4s infinite}
-.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.why-card{padding:22px 15px;background:#fff8e6;border-radius:15px;text-align:center}
-.why-card div{font-size:30px;margin-bottom:12px}
-.why-card strong{display:block;font-size:14px;color:var(--navy)}
-.why-card small{display:block;color:var(--muted);font-size:11px;margin-top:6px}
-.review{background:var(--light)}
-.review-card{max-width:700px;margin:auto;background:white;border-radius:20px;padding:35px;box-shadow:var(--shadow);text-align:center}
-.stars{color:#ffad30;letter-spacing:4px;font-size:20px}
-.review-card p{line-height:1.8;color:var(--muted);margin:18px 0}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}
-.contact-info h2{font:800 35px Outfit;color:var(--navy);margin-bottom:15px}
-.contact-info p{color:var(--muted);line-height:1.8;font-size:14px}
-.contact-item{display:flex;gap:13px;margin-top:22px;align-items:center}
-.contact-item div:first-child{width:43px;height:43px;background:#fff3cf;border-radius:12px;display:grid;place-items:center}
-.contact-item strong{font-size:13px;display:block}
-.contact-item small{color:var(--muted)}
-footer{background:var(--navy);color:#fff;padding:45px 0 20px}
-.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
-footer p,footer a{font-size:13px;color:#c9bfa9;line-height:2}
-footer h3{font:700 18px Outfit;margin-bottom:15px}
-footer a{display:block}
-.footer-bottom{border-top:1px solid #ffffff20;margin-top:30px;padding-top:18px;text-align:center;font-size:11px;color:#c9bfa9}
-.whatsapp{position:fixed;bottom:22px;right:20px;width:57px;height:57px;border-radius:50%;background:#20c66a;color:white;display:grid;place-items:center;font-size:27px;z-index:200;box-shadow:0 8px 25px #20c66a55}
-@media(max-width:800px){
- .navlinks{display:none;position:absolute;top:76px;left:0;width:100%;background:white;padding:20px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch}
- .navlinks.open{display:flex}
- .menu-btn{display:block}
- .nav .desktop-btn{display:none}
- .hero{padding:55px 0}
- .hero-grid{grid-template-columns:1fr}
- .hero-image{max-width:550px;margin:auto}
- .booking-grid{grid-template-columns:1fr 1fr}
- .cards,.fleet-grid{grid-template-columns:1fr 1fr}
- .why-grid{grid-template-columns:1fr 1fr}
- .offer-icon{font-size:65px}
-}
-@media(max-width:520px){
- .topbar .container{justify-content:center;text-align:center}
- .hero h1{font-size:42px}
- section{padding:55px 0}
- .booking-box{padding:20px}
- .booking-grid{grid-template-columns:1fr}
- .cards,.fleet-grid{grid-template-columns:1fr}
- .car-card img{height:210px}
- .offer{padding:28px}
- .offer-icon{display:none}
- .contact-grid,.footer-grid{grid-template-columns:1fr}
- .stats{gap:7px}
- .stat strong{font-size:19px}
-}
-
-.rates{background:var(--light)}
-.rate-wrap{overflow-x:auto;background:#fff;border-radius:18px;box-shadow:var(--shadow)}
-.rate-table{width:100%;border-collapse:collapse;min-width:560px}
-.rate-table th{background:var(--navy);color:#fff;text-align:left;padding:15px 18px;font-size:12px;letter-spacing:1px}
-.rate-table td{padding:16px 18px;border-bottom:1px solid #eadfc8;font-size:14px}
-.rate-table tr:last-child td{border-bottom:0}
-.rate-table td strong{font-family:Outfit;color:var(--navy);font-size:16px}
-.rate-price{font-weight:800;color:var(--blue)}
-.rate-note{font-size:12px;color:var(--muted);margin-top:14px;text-align:center}
-.pkg-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.pkg{background:#fff;border:1px solid #eadfc8;border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:6px;transition:.3s}
-.pkg:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
-.pkg h3{font:700 17px Outfit;color:var(--navy)}
-.pkg small{color:var(--muted);font-size:12px}
-.pkg .rate-price{margin:8px 0 12px;font-size:14px}
-.pkg .btn{padding:10px 14px;font-size:13px;margin-top:auto}
-.map-box{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);margin-top:30px;line-height:0}
-.map-box iframe{width:100%;height:340px;border:0}
-.callbar{display:none}
-@media(max-width:800px){.pkg-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){
- .pkg-grid{grid-template-columns:1fr}
- .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:150;background:#fff;box-shadow:0 -4px 20px #15120d18;padding:10px 12px;gap:10px}
- .callbar a{flex:1;padding:12px;font-size:14px}
- .whatsapp{bottom:80px}
- body{padding-bottom:68px}
-}
-
-.promo-strip{background:linear-gradient(90deg,#ffc21a,#ffb15e);color:#15120d;font-size:12px;font-weight:800;overflow:hidden;white-space:nowrap;padding:8px 0}
-.promo-track{display:inline-block;padding-left:100%;animation:marq 32s linear infinite}
-.promo-track span{margin-right:60px}
-@keyframes marq{to{transform:translateX(-100%)}}
-.offers-sec{background:linear-gradient(180deg,#fff 0%,#fffaf0 100%)}
-.offer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.o-card{position:relative;background:#fff;border:1px solid #eadfc8;border-radius:20px;padding:26px 22px 22px;display:flex;flex-direction:column;gap:8px;transition:.3s;overflow:hidden}
-.o-card:before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:linear-gradient(90deg,var(--blue),#ffd766)}
-.o-card.hot:before{background:linear-gradient(90deg,var(--orange),#ffc27a)}
-.o-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
-.o-tag{align-self:flex-start;font-size:10px;font-weight:800;letter-spacing:1.5px;background:#fff3cf;color:var(--blue);padding:5px 10px;border-radius:50px}
-.o-card.hot .o-tag{background:#fff0e0;color:#d96a00}
-.o-pct{font:800 44px/1 Outfit;color:var(--navy);margin-top:6px}
-.o-pct small{font-size:18px;color:var(--blue);margin-left:2px}
-.o-card h3{font:700 17px Outfit;color:var(--navy)}
-.o-card p{font-size:13px;color:var(--muted);line-height:1.6;flex:1}
-.o-code{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1.5px dashed #d9b44a;background:#fff8e6;border-radius:11px;padding:8px 8px 8px 14px;margin-top:8px}
-.o-code b{font:800 14px Outfit;letter-spacing:2px;color:var(--navy)}
-.o-code button{border:0;background:var(--navy);color:#fff;font-size:11px;font-weight:800;border-radius:8px;padding:7px 11px;cursor:pointer}
-.o-card .btn{padding:11px;font-size:13px;margin-top:6px}
-.o-valid{font-size:11px;color:#8a98ad}
-.spin-banner{margin-top:34px;background:linear-gradient(115deg,#15120d,#2a2318 70%,#b8780a);border-radius:26px;padding:42px 46px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:30px;color:#fff;overflow:hidden;position:relative}
-.spin-banner small{color:#ffd49f;font-weight:800;letter-spacing:2px}
-.spin-banner h2{font:800 clamp(27px,4vw,40px)/1.15 Outfit;margin:12px 0}
-.spin-banner p{font-size:14px;color:#d9d0bb;line-height:1.7;max-width:420px}
-.spin-result{margin-top:18px;min-height:64px}
-.won{display:inline-flex;align-items:center;gap:14px;background:#ffffff14;border:1px solid #ffffff30;border-radius:14px;padding:12px 16px}
-.won strong{font:800 22px Outfit;color:#ffb15e}
-.won .o-code{margin:0;background:#fff}
-.wheel-wrap{position:relative;width:min(320px,80vw);aspect-ratio:1;margin:auto}
-.wheel{position:absolute;inset:0;border-radius:50%;border:8px solid #fff;box-shadow:0 0 0 6px #ffffff25,0 20px 50px #00000050;transition:transform 5s cubic-bezier(.12,.7,.1,1);background:conic-gradient(#b8780a 0 60deg,#ffc21a 60deg 120deg,#2a2318 120deg 180deg,#ffb15e 180deg 240deg,#b8780a 240deg 300deg,#ffc21a 300deg 360deg)}
-.wheel i{position:absolute;left:50%;top:50%;width:0;height:0}
-.wheel i b{position:absolute;left:-30px;top:-132px;width:60px;text-align:center;font:800 17px Outfit;color:#fff;text-shadow:0 1px 3px #0006}
-.wheel i.dk b{color:#15120d;text-shadow:none}
-.wheel-pin{position:absolute;left:50%;top:-14px;transform:translateX(-50%);width:0;height:0;border-left:14px solid transparent;border-right:14px solid transparent;border-top:30px solid #fff;filter:drop-shadow(0 3px 4px #0005);z-index:3}
-.wheel-hub{position:absolute;left:50%;top:50%;width:74px;height:74px;transform:translate(-50%,-50%);border-radius:50%;background:#fff;border:0;font:800 13px Outfit;color:var(--navy);cursor:pointer;z-index:2;box-shadow:0 5px 18px #0004}
-.wheel-hub:disabled{opacity:.7;cursor:not-allowed}
-.coupon-row{display:flex;gap:8px}
-.coupon-row input{text-transform:uppercase}
-.coupon-row button{border:0;background:var(--navy);color:#fff;font-weight:800;border-radius:10px;padding:0 18px;cursor:pointer}
-.coupon-msg{font-size:12px;font-weight:700;margin-top:6px;min-height:16px}
-.coupon-msg.ok{color:#16a36a}.coupon-msg.bad{color:#d33}
-@media(max-width:900px){.offer-grid{grid-template-columns:1fr 1fr}.spin-banner{grid-template-columns:1fr;padding:32px 26px}}
-@media(max-width:520px){.offer-grid{grid-template-columns:1fr}}
-
-/* ===== Black & Yellow cab theme ===== */
-:root{--navy:#15120d;--blue:#b8780a;--orange:#ffc21a;--light:#fffaf0;--text:#1f1a12;--muted:#6f675a;--shadow:6px 6px 0 #15120d}
-.btn{background:#15120d;color:#ffc21a;border-radius:10px}
-.btn:hover{box-shadow:4px 4px 0 #ffc21a;transform:translate(-2px,-2px)}
-.btn-orange,.offer .btn{background:#ffc21a;color:#15120d}
-.btn-orange:hover{box-shadow:4px 4px 0 #15120d}
-.logo-icon{background:#ffc21a;color:#15120d;border-radius:12px}
-header{box-shadow:0 3px 0 #15120d}
-.navlinks a.btn{color:#ffc21a}
-.hero{background:#15120d;padding-bottom:100px}
-.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:repeating-conic-gradient(#15120d 0 25%,#ffc21a 0 50%) 0 0/28px 28px}
-.hero h1{color:#fff}.hero h1 span{color:#ffc21a}
-.hero p{color:#cfc7b6}
-.eyebrow{background:#2a2318;color:#ffc21a;border:1px solid #4a3f2a}
-.hero .btn:not(.btn-orange){background:transparent;color:#fff;border:2px solid #ffffff55}
-.hero .btn:not(.btn-orange):hover{border-color:#ffc21a;box-shadow:none}
-.stat strong{color:#fff}.stat small{color:#b9ae98}
-.hero-image:before{content:"";position:absolute;inset:8% -4% -6% 10%;background:#ffc21a;border-radius:24px;transform:rotate(3deg)}
-.hero-image img{position:relative;border-radius:20px;filter:none;box-shadow:10px 10px 0 #00000040}
-.float-card{border-radius:10px;border:2px solid #15120d;box-shadow:5px 5px 0 #15120d;color:#15120d;z-index:2}
-.booking-section{background:#ffc21a}
-.booking-box{border:3px solid #15120d;border-radius:16px;box-shadow:8px 8px 0 #15120d}
-.field input,.field select,.field textarea{background:#fff;border:2px solid #e3d8c0;border-radius:8px}
-.field input:focus,.field select:focus{border-color:#15120d}
-.coupon-row button{background:#15120d;color:#ffc21a}
-.services,.review{background:#fffaf0}
-.section-head small{color:#b8780a}
-.section-head h2:after{content:"";display:block;width:56px;height:5px;background:#ffc21a;border-radius:3px;margin:12px auto 0}
-.service-card,.car-card,.o-card,.pkg,.why-card,.review-card,.rate-wrap{border:2px solid #15120d;border-radius:14px;box-shadow:5px 5px 0 #15120d;background:#fff}
-.service-card:hover,.car-card:hover,.o-card:hover,.pkg:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 #15120d}
-.why-card{background:#fff8e6}
-.service-icon,.contact-item div:first-child{background:#ffc21a;border-radius:12px}
-.car-card img{border-bottom:2px solid #15120d}
-.o-card:before,.o-card.hot:before{background:#ffc21a;height:8px}
-.o-card.hot:before{background:#15120d}
-.o-tag{background:#15120d;color:#ffc21a}.o-card.hot .o-tag{background:#ffc21a;color:#15120d}
-.o-pct small{color:#b8780a}
-.o-code{border:2px dashed #15120d;background:#fff8e6}
-.o-code button{background:#15120d;color:#ffc21a}
-.rate-table th{background:#15120d;color:#ffc21a}
-.rate-table td{border-bottom:1px solid #eadfc8}
-.spin-banner{background:#15120d;border-radius:20px;border:3px solid #ffc21a;box-shadow:8px 8px 0 #ffc21a}
-.wheel{background:conic-gradient(#15120d 0 60deg,#ffc21a 60deg 120deg,#3a3126 120deg 180deg,#ffd766 180deg 240deg,#15120d 240deg 300deg,#8a5a00 300deg 360deg);border-color:#fff;box-shadow:0 0 0 6px #ffc21a55,0 20px 50px #00000080}
-.wheel-hub{background:#ffc21a;color:#15120d;border:3px solid #15120d}
-.won{background:#ffffff12;border-color:#ffc21a66}.won strong{color:#ffc21a}
-.map-box{border:3px solid #15120d;border-radius:16px;box-shadow:6px 6px 0 #15120d}
-.contact-grid>div:last-child{border:3px solid #15120d;box-shadow:6px 6px 0 #15120d;background:#fff8e6!important;border-radius:16px!important}
-.contact-grid .btn[style*="background:#fff"]{background:#fff!important;color:#15120d!important;border:2px solid #15120d!important}
-footer{background:#15120d;border-top:14px solid #ffc21a}
-footer h3{color:#ffc21a}
-.callbar{border-top:3px solid #15120d}
-.callbar .btn{color:#ffc21a}.callbar .btn-orange{color:#15120d}
-.whatsapp{border:3px solid #15120d;box-shadow:4px 4px 0 #15120d}
-@media(max-width:800px){.hero-image:before{display:none}}
-
-
-.v-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.v-chip{display:flex;align-items:center;gap:16px;background:#fff;border:2px solid #15120d;border-radius:14px;box-shadow:5px 5px 0 #15120d;padding:22px 24px;transition:.3s}
-.v-chip:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 #15120d}
-.v-chip span{width:56px;height:56px;border-radius:14px;background:#ffc21a;display:grid;place-items:center;font-size:30px;flex:none}
-.v-chip strong{font:700 18px Outfit;color:#15120d}
-@media(max-width:800px){.v-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){.v-grid{grid-template-columns:1fr}}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--txt);background:var(--ink);padding:14px 14px 90px;-webkit-font-smoothing:antialiased}
+/* colour-changing background glow */
+body::before{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;
+ background:radial-gradient(40% 35% at 15% 10%,#6a2cff55,transparent 70%),radial-gradient(40% 35% at 90% 30%,#ff2c6a55,transparent 70%),radial-gradient(45% 40% at 30% 95%,#00b3ff44,transparent 70%);
+ animation:hue 14s linear infinite}
+@keyframes hue{to{filter:hue-rotate(360deg)}}
+.wrap{max-width:560px;margin:0 auto;display:grid;gap:16px}
+h1,h2,h3{font-family:Outfit,sans-serif;margin:0}
+/* card with running colour light on the border */
+.card{position:relative;border-radius:26px;padding:26px 20px;background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);overflow:hidden;isolation:isolate;text-align:center;box-shadow:0 18px 44px rgba(0,0,0,.4)}
+.card::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;z-index:-1;pointer-events:none;
+ background:conic-gradient(from var(--a),rgba(255,255,255,.08),#4285f4,#9b72cf,#ff5c7a,var(--gold),rgba(255,255,255,.08));
+ -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 6s linear infinite}
+@keyframes spin{to{--a:360deg}}
+.reveal{opacity:0;transform:translateY(18px);transition:.7s}
+.reveal.in{opacity:1;transform:none}
+/* hero: colour-changing gradient + arcs */
+.hero{padding:34px 20px 30px;background-color:rgba(10,11,18,.85);background-image:linear-gradient(90deg,rgba(66,133,244,.45),rgba(155,114,203,.45),rgba(255,92,122,.45),rgba(0,200,200,.4),rgba(66,133,244,.45));background-size:400% 100%;animation:flow 9s linear infinite}
+@keyframes flow{to{background-position:-400% 0}}
+.arc{position:absolute;border-radius:50%;border:2px solid rgba(255,255,255,.18);z-index:-1;pointer-events:none}
+.arc.a{width:300px;height:300px;right:-120px;bottom:-130px}
+.arc.b{width:210px;height:210px;right:-70px;bottom:-85px;border-color:rgba(255,255,255,.28)}
+.arc.c{width:240px;height:240px;left:-110px;top:-110px}
+.areas{font:600 11.5px Outfit,sans-serif;letter-spacing:3px;color:var(--gold);white-space:nowrap}
+.hero h1{font-size:clamp(30px,9vw,44px);font-weight:800;letter-spacing:2px;margin:14px 0 8px;line-height:1.1}
+.tag{color:#d7dcec;font-size:15px}
+.bar{width:84px;height:4px;border-radius:4px;margin:20px auto;background:linear-gradient(90deg,var(--gold),#ff5c7a)}
+.hero h2{font-size:clamp(21px,6vw,28px);font-weight:800;color:var(--gold);letter-spacing:1px;line-height:1.25}
+.hero p{margin:10px 0 22px;color:#cfd5e8}
+.btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:14px;padding:14px 22px;font:700 15px Outfit,sans-serif;text-decoration:none;cursor:pointer;color:#fff;background:linear-gradient(90deg,#4285f4,#9b72cf,#ff5c7a,#4285f4);background-size:200% 100%;animation:flow2 5s linear infinite}
+@keyframes flow2{to{background-position:-200% 0}}
+.btn.gold{color:#20150a;background:linear-gradient(135deg,#f6d27a,var(--gold))}
+.btn.ghost{background:rgba(255,255,255,.08);border:1px solid var(--line);animation:none}
+.btn:active{transform:scale(.97)}
+.btn[disabled]{opacity:.7;cursor:wait}
+.title{font-size:20px;font-weight:800;letter-spacing:3px;text-transform:uppercase;margin-bottom:18px}
+.sub{color:var(--mute);font-size:14px;margin:-8px 0 18px}
+/* vehicles */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.veh{border:1px solid var(--line);border-radius:18px;padding:18px 6px;background:rgba(255,255,255,.04);color:inherit;font:inherit;cursor:pointer;transition:.25s}
+.veh:hover,.veh:focus-visible{transform:translateY(-3px);border-color:var(--gold)}
+.veh b{display:block;font:800 40px Outfit,sans-serif;color:var(--gold);line-height:1}
+.veh span{display:block;font:800 13px Outfit,sans-serif;letter-spacing:1px;margin-top:6px}
+.veh small{display:block;color:var(--mute);font-size:11px;margin-top:6px}
+/* services */
+.chips{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;text-align:left}
+.chip{display:flex;align-items:center;gap:10px;padding:14px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.04);font-weight:600;font-size:14px}
+.chip i{font-style:normal;font-size:22px}
+/* form */
+form{display:grid;gap:12px;text-align:left}
+label{font-size:12px;font-weight:600;color:var(--mute);letter-spacing:.5px}
+input,select{width:100%;margin-top:6px;padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:#fff;font:inherit;font-size:15px}
+select option{color:#111}
+input:focus,select:focus{outline:2px solid var(--gold);outline-offset:1px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+/* contact */
+.cbox{border:1px solid var(--line);border-radius:18px;padding:18px;background:rgba(255,255,255,.04);margin-bottom:12px;text-align:left}
+.cbox small{display:block;color:var(--gold);font:700 12px Outfit,sans-serif;letter-spacing:3px}
+.cbox strong{display:block;font:800 26px Outfit,sans-serif;margin:6px 0 14px}
+.cbox .btns{justify-content:stretch}.cbox .btn{flex:1}
+.mini{color:var(--mute);font-size:13.5px;line-height:1.9}
+.mini a{color:var(--txt)}
+footer{text-align:center;color:var(--mute);font-size:12.5px;padding:6px 0 4px}
+/* sticky bar */
+.dock{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:536px;margin:0 auto;display:flex;gap:10px;padding:10px;border-radius:20px;background:rgba(14,15,24,.92);border:1px solid var(--line);backdrop-filter:blur(12px);z-index:50}
+.dock .btn{flex:1;padding:13px 10px}
+.toast{position:fixed;left:50%;bottom:104px;transform:translate(-50%,24px);max-width:min(92vw,420px);background:#14233f;color:#fff;border:1px solid var(--line);padding:14px 18px;border-radius:14px;font-weight:600;font-size:14px;text-align:center;opacity:0;pointer-events:none;transition:.35s;z-index:99}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(min-width:700px){body{padding-top:28px}.wrap{max-width:640px}}
 </style>
-
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"TaxiService","name":"Shree Devi Travels Manipal",
-"telephone":"+916362635718","email":"shreedevitravelsofficial@gmail.com",
-"address":{"@type":"PostalAddress","streetAddress":"Eshwar Nagar","addressLocality":"Manipal","addressRegion":"Karnataka","addressCountry":"IN"},
-"areaServed":["Manipal","Udupi","Mangalore","Karnataka","India"],
-"sameAs":["https://www.instagram.com/shree_devitravels_manipal/"]}
-</script>
 </head>
-
 <body>
-<div class="topbar">
- <div class="container">
-  <span>📍 Manipal, Udupi, Karnataka</span>
-  <span>☎ 24/7 Booking Support: +91 63626 35718</span>
- </div>
-</div>
+<main class="wrap">
 
-<header>
- <div class="container nav">
-  <a class="logo" href="#home">
-   <div class="logo-icon">🚕</div>
-   <div><strong>CAB SERVICE IN MANIPAL</strong><small>24/7 BOOKING</small></div>
-  </a>
-  <nav class="navlinks" id="navlinks">
-   <a href="#home">Home</a>
-   <a href="#services">Services</a>
-   <a href="#vehicles">Vehicles</a>
-   <a href="#packages">Packages</a>
-   <a href="#contact">Contact</a>
-   <a href="#booking" class="btn">Book Now ↗</a>
-  </nav>
-  <a class="btn desktop-btn" href="#booking">Book Your Ride ↗</a>
-  <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+<header class="card hero reveal" id="home">
+ <span class="arc a"></span><span class="arc b"></span><span class="arc c"></span>
+ <div class="areas">MANIPAL &nbsp;|&nbsp; UDUPI &nbsp;|&nbsp; MANGALORE</div>
+ <h1>SHREE DEVI<br>CAB SERVICE</h1>
+ <div class="tag">Your Journey, Our Responsibility</div>
+ <div class="bar"></div>
+ <h2>CAB &amp; TOUR PACKAGES<br>ARE AVAILABLE</h2>
+ <p>Safe, comfortable and reliable travel for every trip.</p>
+ <div class="btns">
+  <a class="btn gold" href="#booking">Book Your Ride</a>
+  <a class="btn ghost" href="tel:+916362635718">📞 Call Now</a>
  </div>
 </header>
 
-<main>
-<section class="hero" id="home">
- <div class="container hero-grid">
-  <div>
-   <span class="eyebrow">✦ YOUR TRUSTED TRAVEL PARTNER</span>
-   <h1>Every Journey<br>Starts With <span>Trust.</span></h1>
-   <p>Travel comfortably with Shree Devi Travels Manipal. From local rides to long-distance journeys, we're ready to take you there.</p>
-   <div class="hero-actions">
-    <a href="#booking" class="btn">Book a Cab ↗</a>
-    <a href="tel:+916362635718" class="btn btn-orange">☎ Call Now</a>
-   </div>
-   <div class="stats">
-    <div class="stat"><strong>24/7</strong><small>Booking Support</small></div>
-    <div class="stat"><strong>Safe</strong><small>Travel Experience</small></div>
-    <div class="stat"><strong>All India</strong><small>Travel Coverage</small></div>
-   </div>
-  </div>
-  <div class="hero-image">
-   <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1000&q=85" alt="Premium travel car">
-   <div class="float-card">✦ Travel With Confidence<span>Reliable journeys, every time.</span></div>
-  </div>
+<section class="card reveal" id="fleet">
+ <h2 class="title">Vehicles On Hire</h2>
+ <div class="grid3">
+  <button class="veh" onclick="chooseVehicle('4 Seater Car')"><b>4</b><span>SEATER</span><small>Cars</small></button>
+  <button class="veh" onclick="chooseVehicle('7 Seater (Innova Crysta)')"><b>7</b><span>SEATER</span><small>Innova Crysta</small></button>
+  <button class="veh" onclick="chooseVehicle('14 Seater (Tempo Traveller)')"><b>14</b><span>SEATER</span><small>Tempo Traveller</small></button>
+  <button class="veh" onclick="chooseVehicle('25 Seater Mini Bus')"><b>25</b><span>SEATER</span><small>Mini Bus</small></button>
+  <button class="veh" onclick="chooseVehicle('33 Seater Bus')"><b>33</b><span>SEATER</span><small>Bus</small></button>
+  <button class="veh" onclick="chooseVehicle('49 Seater Bus')"><b>49</b><span>SEATER</span><small>Bus</small></button>
  </div>
 </section>
 
-<section class="booking-section" id="booking">
- <div class="container">
-  <form class="booking-box" id="bookingForm">
-   <h2>Book Your Journey 🚕</h2>
-   <p>Enter your trip details. We'll connect you with our booking team on WhatsApp.</p>
-   <div class="booking-grid">
-    <div class="field"><label>Your Name *</label><input id="name" required placeholder="Enter your name"></div>
-    <div class="field"><label>Mobile Number *</label><input id="phone" required type="tel" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number"></div>
-    <div class="field"><label>Trip Type</label><select id="trip"><option>Local Trip</option><option>Airport Transfer</option><option>Outstation Trip</option><option>Family Tour</option><option>Temple Tour</option><option>Corporate Travel</option></select></div>
-    <div class="field"><label>Pickup Location *</label><input id="pickup" required placeholder="Pickup address"></div>
-    <div class="field"><label>Drop Location *</label><input id="drop" required placeholder="Destination"></div>
-    <div class="field"><label>Travel Date *</label><input id="date" required type="date"></div>
-    <div class="field"><label>Pickup Time</label><input id="time" type="time"></div>
-    <div class="field"><label>Passengers</label><select id="passengers"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8+</option></select></div>
-    <div class="field"><label>Preferred Vehicle</label><select id="vehicle"><option>Any Available Vehicle</option><option>Hatchback / Sedan</option><option>SUV / MUV</option><option>Innova Crysta</option><option>Tempo Traveller</option><option>Mini Bus / Bus</option></select></div>
-   </div>
-   <button class="btn booking-submit" type="submit">Send Booking Request on WhatsApp ↗</button>
-  </form>
+<section class="card reveal" id="services">
+ <h2 class="title">Our Services</h2>
+ <div class="chips">
+  <div class="chip"><i>✈️</i>Airport Transfers</div>
+  <div class="chip"><i>🛣️</i>Outstation Trips</div>
+  <div class="chip"><i>👨‍👩‍👧</i>Family Tours</div>
+  <div class="chip"><i>🛕</i>Temple Tours</div>
+  <div class="chip"><i>🏢</i>Corporate Travel</div>
+  <div class="chip"><i>🎓</i>Group Outings</div>
  </div>
 </section>
 
-<section class="services" id="services">
- <div class="container">
-  <div class="section-head">
-   <small>WHAT WE OFFER</small>
-   <h2>Travel Services</h2>
-   <p>Comfortable rides for every destination and occasion.</p>
+<section class="card reveal" id="booking">
+ <h2 class="title">Book Your Journey</h2>
+ <p class="sub">Fill in your trip details. Our team will call you to confirm.</p>
+ <form id="bookingForm" novalidate>
+  <div class="two">
+   <label>Your Name *<input id="name" required placeholder="Full name" autocomplete="name"></label>
+   <label>Mobile Number *<input id="phone" required type="tel" maxlength="10" inputmode="numeric" placeholder="10-digit number" autocomplete="tel"></label>
   </div>
-  <div class="cards">
-   <article class="service-card"><div class="service-icon">✈️</div><h3>Airport Transfers</h3><p>Convenient airport pickup and drop services with comfortable vehicles.</p></article>
-   <article class="service-card"><div class="service-icon">🛣️</div><h3>Outstation Trips</h3><p>Explore destinations across Karnataka and all over India.</p></article>
-   <article class="service-card"><div class="service-icon">👨‍👩‍👧</div><h3>Family Tours</h3><p>Enjoy memorable journeys with family and friends.</p></article>
-   <article class="service-card"><div class="service-icon">🛕</div><h3>Temple Tours</h3><p>Plan convenient temple visits and pilgrimage journeys.</p></article>
-   <article class="service-card"><div class="service-icon">🏢</div><h3>Corporate Travel</h3><p>Travel arrangements for office trips and business requirements.</p></article>
-   <article class="service-card"><div class="service-icon">🎓</div><h3>Group Outings</h3><p>Travel solutions for student trips and group journeys.</p></article>
+  <label>Trip Type<select id="trip"><option>Local Trip</option><option>Airport Transfer</option><option>Outstation Trip</option><option>Family Tour</option><option>Temple Tour</option><option>Corporate Travel</option></select></label>
+  <label>Pickup Location *<input id="pickup" required placeholder="Pickup address"></label>
+  <label>Drop Location *<input id="drop" required placeholder="Destination"></label>
+  <div class="two">
+   <label>Travel Date *<input id="date" required type="date"></label>
+   <label>Pickup Time<input id="time" type="time"></label>
   </div>
+  <div class="two">
+   <label>Passengers<select id="passengers"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8+</option></select></label>
+   <label>Vehicle<select id="vehicle"><option>Any Available Vehicle</option><option>4 Seater Car</option><option>7 Seater (Innova Crysta)</option><option>14 Seater (Tempo Traveller)</option><option>25 Seater Mini Bus</option><option>33 Seater Bus</option><option>49 Seater Bus</option></select></label>
+  </div>
+  <button class="btn gold booking-submit" type="submit">Send Booking Request</button>
+ </form>
+</section>
+
+<section class="card reveal" id="contact">
+ <h2 class="title">Contact Us</h2>
+ <div class="cbox">
+  <small>BOOKINGS &amp; ENQUIRIES</small>
+  <strong>+91 63626 35718</strong>
+  <div class="btns"><a class="btn" href="tel:+916362635718">Call</a><a class="btn ghost" href="mailto:shreedevitravelsofficial@gmail.com">Email</a></div>
+ </div>
+ <div class="mini">
+  📍 Eshwar Nagar, Manipal, Udupi, Karnataka<br>
+  ✉️ <a href="mailto:shreedevitravelsofficial@gmail.com">shreedevitravelsofficial@gmail.com</a><br>
+  📸 Instagram: <a href="https://www.instagram.com/shree_devitravels_manipal/" target="_blank" rel="noopener">@shree_devitravels_manipal</a><br>
+  ⭐ <a href="https://share.google/R9Xp2Buk68aSfJ9sc" target="_blank" rel="noopener">Read &amp; leave a Google Review</a>
  </div>
 </section>
 
-<section id="vehicles">
- <div class="container">
-  <div class="section-head"><small>OUR FLEET</small><h2>All Types of Vehicles Available</h2><p>From small cars to big groups, we have the right vehicle for every trip.</p></div>
-  <div style="text-align:center;margin-top:10px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
-   <a href="#booking" class="btn">Book Your Vehicle ↗</a>
-   <a href="tel:+916362635718" class="btn btn-orange">☎ Call Now</a>
-  </div>
- </div>
-</section>
-
-
-<section class="rates" id="packages">
- <div class="container">
-  <div class="section-head"><small>POPULAR ROUTES</small><h2>Packages From Manipal</h2><p>Tap a destination to start your booking.</p></div>
-  <div class="pkg-grid" id="pkgGrid"></div>
- </div>
-</section>
-
-
-<section>
- <div class="container">
-  <div class="section-head"><small>WHY CHOOSE US</small><h2>Your Journey, Our Responsibility.</h2><p>Travel with comfort, care and confidence.</p></div>
-  <div class="why-grid">
-   <div class="why-card"><div>🛡️</div><strong>Safe Journeys</strong><small>Careful and responsible travel</small></div>
-   <div class="why-card"><div>⏰</div><strong>On-Time Pickup</strong><small>Timely pickup arrangements</small></div>
-   <div class="why-card"><div>🚘</div><strong>Clean Vehicles</strong><small>Comfortable travel options</small></div>
-   <div class="why-card"><div>📞</div><strong>24/7 Support</strong><small>Booking assistance anytime</small></div>
-  </div>
- </div>
-</section>
-
-<section class="review">
- <div class="container">
-  <div class="section-head"><small>CUSTOMER EXPERIENCE</small><h2>Our Customers, Our Pride</h2><p>Your trust makes every journey special.</p></div>
-  <div class="review-card">
-   <div class="stars">★★★★★</div>
-   <p>"Thank you for choosing Shree Devi Travels Manipal. We appreciate your trust and support. Every journey matters to us."</p>
-   <strong>Shree Devi Travels Manipal</strong>
-   <p><a href="https://share.google/R9Xp2Buk68aSfJ9sc" target="_blank" rel="noopener" style="color:#b8780a;font-weight:800">Read & Leave a Google Review ↗</a></p>
-  </div>
- </div>
-</section>
-
-<section id="contact">
- <div class="container contact-grid">
-  <div class="contact-info">
-   <small style="color:#b8780a;font-weight:800;letter-spacing:2px">GET IN TOUCH</small>
-   <h2>Let's Plan Your Next Journey.</h2>
-   <p>Need a cab? Contact our team for bookings and travel enquiries.</p>
-   <div class="contact-item"><div>📞</div><div><strong>Call / WhatsApp</strong><small>+91 63626 35718</small></div></div>
-   <div class="contact-item"><div>📍</div><div><strong>Location</strong><small>Eshwar Nagar, Manipal, Udupi, Karnataka</small></div></div>
-   <div class="contact-item"><div>✉️</div><div><strong>Email</strong><small>shreedevitravelsofficial@gmail.com</small></div></div>
-   <div class="contact-item"><div>📸</div><div><strong>Instagram</strong><small>@shree_devitravels_manipal</small></div></div>
-  </div>
-  <div style="background:#fff8e6;border-radius:22px;padding:30px;display:flex;flex-direction:column;justify-content:center">
-   <h2 style="font:800 27px Outfit;color:#15120d">Ready to Travel?</h2>
-   <p style="color:#6f675a;line-height:1.8;margin:14px 0 24px">Your destination is just one booking away. Contact us today.</p>
-   <a href="tel:+916362635718" class="btn">☎ Call Us Now</a>
-   <a href="https://www.instagram.com/shree_devitravels_manipal/" target="_blank" rel="noopener" class="btn btn-orange" style="margin-top:12px">Follow on Instagram ↗</a>
-   <a href="https://share.google/R9Xp2Buk68aSfJ9sc" target="_blank" rel="noopener" class="btn" style="margin-top:12px;background:#fff;color:#b8780a;border:1px solid #eadfc8">Google Reviews ↗</a>
-  </div>
- </div>
-
-  <div class="container map-box" style="margin-top:35px">
-   <iframe title="Shree Devi Travels Manipal location" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Eshwar+Nagar,+Manipal,+Udupi,+Karnataka&output=embed"></iframe>
-  </div>
-</section>
+<footer>© <span id="year"></span> SHREE DEVI CAB SERVICE · Safe · Reliable · Comfortable</footer>
 </main>
 
-<footer>
- <div class="container">
-  <div class="footer-grid">
-   <div><h3>🚕 SHREE DEVI TRAVELS MANIPAL</h3><p>Safe Journeys. Reliable Service. Unforgettable Experiences.</p><p>Your Journey, Our Responsibility. ❤️</p></div>
-   <div><h3>Quick Links</h3><a href="#home">Home</a><a href="#services">Services</a><a href="#vehicles">Vehicles</a><a href="#packages">Packages</a><a href="#booking">Book Now</a></div>
-   <div><h3>Our Services</h3><a href="#services">Airport Transfers</a><a href="#services">Outstation Trips</a><a href="#services">Family Tours</a><a href="#services">Temple Tours</a></div>
-  </div>
-  <div class="footer-bottom">© <span id="year"></span> SHREE DEVI TRAVELS MANIPAL. All Rights Reserved.</div>
- </div>
-</footer>
-
-<div class="callbar">
- <a class="btn" href="tel:+916362635718">☎ Call Now</a>
- <a class="btn btn-orange" href="#booking">Book Now ↗</a>
-</div>
-
-<a class="whatsapp" href="https://wa.me/916362635718" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
+<nav class="dock" aria-label="Quick actions">
+ <a class="btn ghost" href="tel:+916362635718">📞 Call</a>
+ <a class="btn gold" href="#booking">🚕 Book Now</a>
+</nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-const BOOKING_NUMBER = "916362635718";
+/* Orders are e-mailed to the Gmail linked with this Web3Forms key. */
+const ORDER_EMAIL_KEY = "af0e9c6f-ee37-4877-9299-98569890a8b6";
+const $ = id => document.getElementById(id);
 
-/* price: package price in rupees, "" = "Call for price" */
-const PACKAGES=[
- {to:"Udupi - Malpe",note:"Local sightseeing",price:""},
- {to:"Mangalore Airport",note:"Pickup / Drop",price:""},
- {to:"Kollur Mookambika",note:"Temple tour",price:""},
- {to:"Gokarna",note:"Beach & temple",price:""},
- {to:"Coorg",note:"Outstation",price:""},
- {to:"Mysuru",note:"Outstation",price:""},
- {to:"Bengaluru",note:"Outstation",price:""},
- {to:"Dharmasthala - Kukke",note:"Temple tour",price:""}
-];
-document.getElementById("pkgGrid").innerHTML=PACKAGES.map(p=>
- `<div class="pkg"><h3>${p.to}</h3><small>Manipal → ${p.note}</small>
- <div class="rate-price">${p.price===""?"Call for price":"From ₹"+p.price}</div>
- <button class="btn" onclick="choosePackage('${p.to}')">Enquire ↗</button></div>`).join("");
-function choosePackage(dest){
- document.getElementById("drop").value=dest;
- if(!document.getElementById("pickup").value)document.getElementById("pickup").value="Manipal";
- document.getElementById("booking").scrollIntoView({behavior:"smooth"});
+function showToast(msg){
+ const t = $("toast");
+ t.textContent = msg; t.classList.add("show");
+ clearTimeout(showToast._t); showToast._t = setTimeout(() => t.classList.remove("show"), 6000);
+}
+function chooseVehicle(v){
+ $("vehicle").value = v;
+ $("booking").scrollIntoView({behavior:"smooth"});
 }
 
+$("date").min = new Date().toISOString().split("T")[0];
+$("year").textContent = new Date().getFullYear();
 
-function toggleMenu(){
- document.getElementById("navlinks").classList.toggle("open");
-}
-document.querySelectorAll(".navlinks a").forEach(a=>{
- a.addEventListener("click",()=>document.getElementById("navlinks").classList.remove("open"));
-});
+/* fade-in on scroll */
+const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), {threshold:.12});
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+setTimeout(() => document.querySelectorAll(".reveal").forEach(el => el.classList.add("in")), 2500);
 
-
-document.getElementById("date").min=new Date().toISOString().split("T")[0];
-document.getElementById("year").textContent=new Date().getFullYear();
-
-document.getElementById("bookingForm").addEventListener("submit",function(e){
+$("bookingForm").addEventListener("submit", async function(e){
  e.preventDefault();
- const name=document.getElementById("name").value.trim();
- const phone=document.getElementById("phone").value.trim();
- if(!/^[0-9]{10}$/.test(phone)){
-  alert("Please enter a valid 10-digit mobile number.");
-  return;
+ const btn = this.querySelector(".booking-submit"), v = id => $(id).value.trim();
+ const name = v("name"), phone = v("phone"), today = new Date().toISOString().split("T")[0];
+
+ if(name.length < 2){ showToast("Please enter your name."); return; }
+ if(!/^[6-9][0-9]{9}$/.test(phone)){ showToast("Please enter a valid 10-digit mobile number."); return; }
+ if(!v("pickup") || !v("drop")){ showToast("Please enter pickup and drop locations."); return; }
+ if(!v("date") || v("date") < today){ showToast("Please choose today or a future date."); return; }
+
+ const label = btn.textContent;
+ btn.disabled = true; btn.textContent = "Sending...";
+ try{
+  const res = await fetch("https://api.web3forms.com/submit", {
+   method:"POST",
+   headers:{"Content-Type":"application/json","Accept":"application/json"},
+   body:JSON.stringify({
+    access_key:ORDER_EMAIL_KEY,
+    subject:"New Booking: " + name + " - " + v("trip") + " (" + v("date") + ")",
+    from_name:"Shree Devi Cab Service Website",
+    botcheck:"",
+    "Customer Name":name, "Customer Phone":phone, "Trip Type":v("trip"),
+    "Pickup":v("pickup"), "Drop":v("drop"), "Travel Date":v("date"),
+    "Pickup Time":v("time") || "Not specified", "Passengers":v("passengers"), "Vehicle":v("vehicle")
+   })
+  });
+  const data = await res.json();
+  if(!res.ok || !data.success) throw new Error(data.message || "Not accepted");
+  showToast("✅ Booking request sent! Our team will call you shortly to confirm.");
+  this.reset(); $("date").min = today;
+ }catch(err){
+  console.warn("Booking e-mail failed", err);
+  showToast("⚠️ Could not send your request. Please try again or call +91 63626 35718.");
  }
- const details=[
-  "🚕 *NEW BOOKING ENQUIRY*",
-  "",
-  "*Shree Devi Travels Manipal*",
-  "Name: "+name,
-  "Customer Phone: "+phone,
-  "Trip: "+document.getElementById("trip").value,
-  "Pickup: "+document.getElementById("pickup").value,
-  "Drop: "+document.getElementById("drop").value,
-  "Date: "+document.getElementById("date").value,
-  "Time: "+(document.getElementById("time").value||"Not specified"),
-  "Passengers: "+document.getElementById("passengers").value,
-  "Vehicle: "+document.getElementById("vehicle").value,
-  "",
-  "Please confirm availability and share the quotation.",
-  "Thank you!"
- ].join("\n");
- const waUrl="https://wa.me/"+BOOKING_NUMBER+"?text="+encodeURIComponent(details);
- document.getElementById("bookingForm").reset();
- let w=null;
- try{w=window.open(waUrl,"_blank")}catch(err){}
- if(!w){window.location.href=waUrl}
+ btn.disabled = false; btn.textContent = label;
 });
 </script>
 </body>
